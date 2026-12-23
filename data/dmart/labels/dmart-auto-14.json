@@ -1,0 +1,28 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART KOTHRUD)",
+  "date": "18/11/2025",
+  "items": [
+    {
+      "name": "ONION 1kg",
+      "qty": 1.2,
+      "price": 32.0
+    },
+    {
+      "name": "KELLOGGS CHOCOS",
+      "qty": 1,
+      "price": 185.0
+    },
+    {
+      "name": "VIM BAR 3x150g",
+      "qty": 1,
+      "price": 48.0
+    }
+  ],
+  "total": 271.4,
+  "source_filename": "dmart-auto-14.png",
+  "expected_status": "ok",
+  "items_sum": 271.4
+}

@@ -1,0 +1,43 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART VIMAN NAGAR)",
+  "date": "23/11/2025",
+  "items": [
+    {
+      "name": "BASMATI RICE 1kg",
+      "qty": 1,
+      "price": 48.5
+    },
+    {
+      "name": "TOOR DAL 1kg",
+      "qty": 1,
+      "price": 93.0
+    },
+    {
+      "name": "SURF EXCEL 1kg",
+      "qty": 1,
+      "price": 125.5
+    },
+    {
+      "name": "COLGATE 200g",
+      "qty": 1,
+      "price": 69.3
+    },
+    {
+      "name": "TATA TEA 500g",
+      "qty": 1,
+      "price": 215.0
+    },
+    {
+      "name": "BRITANNIA BREAD",
+      "qty": 1,
+      "price": 42.0
+    }
+  ],
+  "total": 593.3,
+  "source_filename": "dmart-04-medium-basket.png",
+  "expected_status": "ok",
+  "items_sum": 593.3
+}

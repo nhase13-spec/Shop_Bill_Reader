@@ -1,0 +1,16 @@
+filename,expected_status,expected_total,items_sum,notes
+dmart-01-good-small.png,ok,124.0,124.0,small grocery basket
+dmart-02-good-weighted.png,ok,186.61,186.61,decimal kg qty like real DMart
+dmart-03-wrong-total.png,needs_review,999.99,439.52,printed total wrong vs line items
+dmart-04-medium-basket.png,ok,593.3,593.3,medium 6-item basket
+dmart-05-savings-mrp.png,ok,652.5,652.5,mixed FMCG + non-food style lines
+dmart-auto-06.png,ok,536.4,536.4,auto-generated variant
+dmart-auto-07.png,ok,488.4,488.4,auto-generated variant
+dmart-auto-08.png,ok,536.4,536.4,auto-generated variant
+dmart-auto-09.png,ok,396.0,396.0,auto-generated variant
+dmart-auto-10.png,ok,277.4,277.4,auto-generated variant
+dmart-auto-11.png,ok,156.0,156.0,auto-generated variant
+dmart-auto-12.png,needs_review,7777.77,130.4,auto-generated variant wrong total
+dmart-auto-13.png,ok,351.4,351.4,auto-generated variant
+dmart-auto-14.png,ok,271.4,271.4,auto-generated variant
+dmart-auto-15.png,ok,332.4,332.4,auto-generated variant

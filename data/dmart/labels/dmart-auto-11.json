@@ -1,0 +1,28 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART VIMAN NAGAR)",
+  "date": "15/11/2025",
+  "items": [
+    {
+      "name": "POTATO 1kg",
+      "qty": 2.0,
+      "price": 28.0
+    },
+    {
+      "name": "EVEREST GARAM MASALA",
+      "qty": 1,
+      "price": 38.0
+    },
+    {
+      "name": "PARLE G 800g",
+      "qty": 1,
+      "price": 62.0
+    }
+  ],
+  "total": 156.0,
+  "source_filename": "dmart-auto-11.png",
+  "expected_status": "ok",
+  "items_sum": 156.0
+}

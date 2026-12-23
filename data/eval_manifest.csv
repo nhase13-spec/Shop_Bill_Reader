@@ -1,0 +1,6 @@
+filename,expected_status,notes
+01-good-bill.png,ok,canonical demo
+02-wrong-total.png,needs_review,total mismatch
+03-hindi-bill.png,ok,hindi item names
+04-not-bill.png,refused,non-bill image
+05-two-bills.png,needs_review,multiple receipts

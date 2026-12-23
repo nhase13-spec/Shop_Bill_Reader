@@ -1,0 +1,28 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART HENJAMADI)",
+  "date": "24/11/2025",
+  "items": [
+    {
+      "name": "LADIES CLOTH FO-FO5",
+      "qty": 1,
+      "price": 299.0
+    },
+    {
+      "name": "SNICKERS MULTIPACK",
+      "qty": 1,
+      "price": 119.0
+    },
+    {
+      "name": "PAMPERS SMALL",
+      "qty": 1,
+      "price": 234.5
+    }
+  ],
+  "total": 652.5,
+  "source_filename": "dmart-05-savings-mrp.png",
+  "expected_status": "ok",
+  "items_sum": 652.5
+}

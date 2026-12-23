@@ -1,0 +1,28 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART KOTHRUD)",
+  "date": "22/11/2025",
+  "items": [
+    {
+      "name": "BROOKE BOND TAJ",
+      "qty": 1,
+      "price": 125.5
+    },
+    {
+      "name": "DHARA GROUNDNUT 1L",
+      "qty": 1,
+      "price": 215.0
+    },
+    {
+      "name": "ACT II BUTTER 450g",
+      "qty": 1,
+      "price": 99.02
+    }
+  ],
+  "total": 999.99,
+  "source_filename": "dmart-03-wrong-total.png",
+  "expected_status": "needs_review",
+  "items_sum": 439.52
+}

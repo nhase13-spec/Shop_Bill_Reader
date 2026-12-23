@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+output/
+.env
+*.xlsx
+
+# Optional: your real bill photo (remove this line if you intentionally share it)
+data/dmart/images/00-reference-real.jpg
+data/dmart/labels/00-reference-real.json

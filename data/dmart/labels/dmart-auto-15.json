@@ -1,0 +1,33 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART HENJAMADI)",
+  "date": "19/11/2025",
+  "items": [
+    {
+      "name": "AMUL TAAZA 1L",
+      "qty": 2,
+      "price": 27.0
+    },
+    {
+      "name": "KELLOGGS CHOCOS",
+      "qty": 1,
+      "price": 185.0
+    },
+    {
+      "name": "MTR RTE PAV BHAJI",
+      "qty": 1,
+      "price": 55.0
+    },
+    {
+      "name": "ONION 1kg",
+      "qty": 1.2,
+      "price": 32.0
+    }
+  ],
+  "total": 332.4,
+  "source_filename": "dmart-auto-15.png",
+  "expected_status": "ok",
+  "items_sum": 332.4
+}

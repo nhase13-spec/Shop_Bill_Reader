@@ -1,0 +1,53 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART KOTHRUD)",
+  "date": "12/11/2025",
+  "items": [
+    {
+      "name": "ONION 1kg",
+      "qty": 1.2,
+      "price": 32.0
+    },
+    {
+      "name": "MTR RTE PAV BHAJI",
+      "qty": 1,
+      "price": 55.0
+    },
+    {
+      "name": "VIM BAR 3x150g",
+      "qty": 1,
+      "price": 48.0
+    },
+    {
+      "name": "EVEREST GARAM MASALA",
+      "qty": 1,
+      "price": 38.0
+    },
+    {
+      "name": "KELLOGGS CHOCOS",
+      "qty": 1,
+      "price": 185.0
+    },
+    {
+      "name": "PARLE G 800g",
+      "qty": 1,
+      "price": 62.0
+    },
+    {
+      "name": "AMUL TAAZA 1L",
+      "qty": 2,
+      "price": 27.0
+    },
+    {
+      "name": "POTATO 1kg",
+      "qty": 2.0,
+      "price": 28.0
+    }
+  ],
+  "total": 536.4,
+  "source_filename": "dmart-auto-08.png",
+  "expected_status": "ok",
+  "items_sum": 536.4
+}

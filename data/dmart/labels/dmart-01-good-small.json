@@ -1,0 +1,28 @@
+{
+  "is_bill": true,
+  "multiple_bills_detected": false,
+  "refuse_reason": null,
+  "shop": "DMart (DMART HENJAMADI)",
+  "date": "20/11/2025",
+  "items": [
+    {
+      "name": "GOKUL FULL CR 500g",
+      "qty": 1,
+      "price": 41.0
+    },
+    {
+      "name": "NUTRILITE POHA 700g",
+      "qty": 1,
+      "price": 49.0
+    },
+    {
+      "name": "HALDIRAM ALU 250g",
+      "qty": 1,
+      "price": 34.0
+    }
+  ],
+  "total": 124.0,
+  "source_filename": "dmart-01-good-small.png",
+  "expected_status": "ok",
+  "items_sum": 124.0
+}
